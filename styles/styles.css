@@ -1,60 +1,131 @@
-@import url('https://fonts.googleapis.com/css2?family=Hind+Madurai:wght@300;400;500;600;700&display=swap');
+@import url("https://fonts.googleapis.com/css2?family=Hind+Madurai:wght@300;400;500;600;700&display=swap");
 
 * {
   box-sizing: border-box;
   scroll-behavior: smooth;
 }
-.google-font{
-    font-family: "Hind Madurai", sans-serif;
 
+.google-font {
+  font-family: "Hind Madurai", sans-serif;
 }
 
-body{
+body {
   margin: 0;
   padding: 0;
 }
-/* .container {
-  max-width: 1920px;
-  margin: auto;
-} */
 
+.banner-parent {
+  min-height: 200px;
+}
 
-
-.copybtn{
+.copybtn {
   @apply btn btn-success text-white font-semibold rounded-full px-6 py-2;
   width: 127px;
-height: 52px;
-padding: 12px 36px 12px 36px;
-margin: 0px 8px;
-border-radius: 50px;
-background: rgba(0, 166, 62, 1);
-color: rgba(255, 255, 255, 1);
-font-size: 16px;
-line-height: 24px;
-text-align: center;
+  height: 52px;
+  padding: 12px 36px 12px 36px;
+  margin: 0px 8px;
+  border-radius: 50px;
+  background: rgba(0, 166, 62, 1);
+  color: rgba(255, 255, 255, 1);
+  font-size: 16px;
+  line-height: 24px;
+  text-align: center;
 }
 
-
-.callbtn{
+.callbtn {
   width: 132px;
-height: 40px;
-padding: 16px;
-border-radius: 8px;
-background: rgba(0, 166, 62, 1);
-color: rgba(255, 255, 255, 1);
-font-size: 16px;
-line-height: 24px;
-text-align: center;
+  height: 40px;
+  padding: 16px;
+  border-radius: 8px;
+  background: rgba(0, 166, 62, 1);
+  color: rgba(255, 255, 255, 1);
+  font-size: 16px;
+  line-height: 24px;
+  text-align: center;
 }
 
-.clearbtn{
-    width: 114px;
-height: 52px;
-padding: 12px 36px 12px 36px;
-border-radius: 50px;
-background: rgba(0, 166, 62, 1);
-color: rgba(255, 255, 255, 1);
-font-size: 16px;
-line-height: 24px;
-text-align: center;
+.callbtn:hover {
+  background: rgb(199, 66, 95);
+}
+
+.clearbtn {
+  width: 114px;
+  height: 52px;
+  padding: 12px 36px 12px 36px;
+  border-radius: 50px;
+  background: rgba(0, 166, 62, 1);
+  color: rgba(255, 255, 255, 1);
+  font-size: 16px;
+  line-height: 24px;
+  text-align: center;
+}
+
+/* responsive */
+
+@media screen and (max-width: 768px) {
+  .callbtn,
+  .copybtn,
+  .clearbtn {
+    font-size: 12px;
+    padding: 6px 12px;
+  }
+
+  .card-parent {
+    flex-direction: column;
+  }
+  .right-card {
+    width: 100%;
+  }
+  .left-total-9card {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+  }
+  .navbar {
+    display: grid;
+  }
+}
+
+@media screen and (max-width: 640px) {
+  .callbtn,
+  .copybtn,
+  .clearbtn {
+    font-size: 12px;
+    padding: 6px 12px;
+  }
+  .card-parent {
+    flex-direction: column;
+  }
+  .right-card {
+    width: 100%;
+  }
+  .left-total-9card {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+  }
+  .navbar {
+    display: grid;
+  }
+}
+
+@media screen and (max-width: 576px) {
+  .callbtn,
+  .copybtn,
+  .clearbtn {
+    font-size: 12px;
+    padding: 6px 12px;
+  }
+
+  .card-parent {
+    flex-direction: column;
+  }
+  .right-card {
+    width: 100%;
+  }
+  .left-total-9card {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+  }
+  .navbar {
+    display: grid;
+  }
 }
